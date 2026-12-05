@@ -1,0 +1,13 @@
+# Entorno virtual de uv
+.venv/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Checkpoints de Jupyter
+.ipynb_checkpoints/
+
+# Variables de entorno y secretos
+.env
